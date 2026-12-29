@@ -5,4 +5,4 @@ I used to publish Minecraft Cheating content but i don't do that anymore.
 
 Main youtube channel: https://www.youtube.com/@MichiHax
 
-Second youtube channel: https://www.youtube.com/@MichiHax2
+Second youtube channel: https://www.youtube.com/@MichiHax2 (inactive)
