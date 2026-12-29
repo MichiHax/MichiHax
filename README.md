@@ -1,4 +1,4 @@
-## Hi! :3 🐱
+## Hi!
 
 I am a YouTuber that loves cats and is currently making Geometry Dash showcases.
 I used to publish Minecraft Cheating content but i don't do that anymore.
